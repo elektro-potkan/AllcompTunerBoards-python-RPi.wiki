@@ -1,3 +1,5 @@
+Usage
+=====
 To be able to use this "Library", you need to have `smbus.SMBus` and `RPi.GPIO` installed. This is already done in standard Raspbian releases - you can just check them by running the python console
 ```bash
 sudo python
