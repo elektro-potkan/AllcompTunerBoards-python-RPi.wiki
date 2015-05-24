@@ -83,7 +83,7 @@ treble(level = None, dB = False)
 tune(freq = None)
 tuner_enable_frontend_i2c(enable = None)
 ```
-The `dB` parameters in some methods are there bacause the methods controlls volume, gain, etc. When used without the `dB` parameter or when set to `False`, they will accept and also print the setting is steps. The steps alwas starts at 0 meaning lowest volume, no gain, center of the range for bass or treble, etc. The number of steps are the number of different combinations that can be passed to the chips. You can get the highest/ lowest possible step by muting the amplifier and setting them to some really high/low value. The methods will limit the value inside the allowed range and returns the current limited setting. When the `dB` parameter is set to `True`, the method accept/returns the volume... parameters in dB values mentioned in the datasheets.
+The `dB` parameters in some methods are there bacause the methods controlls volume, gain, etc. When used without the `dB` parameter or when set to `False`, they will accept and also print the setting in steps. The steps alwas starts at 0 meaning lowest volume, no gain, center of the range for bass or treble, etc. The number of steps are the number of different combinations that can be passed to the chips. You can get the highest/ lowest possible step by muting the amplifier and setting them to some really high/low value. The methods will limit the value inside the allowed range and returns the current limited setting. When the `dB` parameter is set to `True`, the method accept/returns the volume... parameters in dB values mentioned in the datasheets.
 
 If you need more info about the methods, look into the file `Board.py` - each method has a comment what it does and what arguments you can pass to it.
 
