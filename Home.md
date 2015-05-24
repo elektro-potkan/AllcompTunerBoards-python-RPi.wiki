@@ -65,6 +65,7 @@ The actual instance stores internally the setup of the board and it is restoring
 As simply as above, you can also change all of the feautures of the tuner-board except for the finer setting of tunning. For now, there are hardcoded bytes:
 - `0x7A 0x01` for the tuner backend chip with the possibility to change the 8th bit from the first byte - enables the I2C bus to tuner frontend chip
 - `freq-low freq-high 0x37 0x00` for the tuner frontend chip
+
 The DSP can be completely controlled via simple instance methods.
 
 If you really need to adjust some setting of the tuner chips, then you can "steal" the I2C bus instance from the tuner instance - it is stored in the `_bus` variable. You will find additional info about its methods on the internet. If you need, you can use the method `tuner_enable_frontend_i2c(True/False)` to enable the I2C bus to the frontend chip but this will also change the setting of the backend chip to the hardcoded one...
