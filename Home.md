@@ -1,6 +1,18 @@
-Usage
-=====
-To be able to use this "Library", you need to have `smbus.SMBus` and `RPi.GPIO` installed. This is already done in standard Raspbian releases - you can just check them by running the python console
+Prerequisities
+==============
+To be able to use this "Library", you need to have `smbus.SMBus` and `RPi.GPIO` python modules installed.
+
+The `RPi.GPIO` is already installed in standard Raspbian releases but you may need to install the `smbus.SMBus` manually by
+```bash
+sudo apt-get update
+sudo apt-get install python-smbus
+```
+You may also need to load the I2C kernel module at each start by
+```bash
+sudo modprobe i2c-dev
+```
+
+You can check if all is OK then by running the python console
 ```bash
 sudo python
 ```
@@ -8,9 +20,13 @@ and typing in the commands
 ```python
 from smbus import SMBus
 from RPi import GPIO
+SMBus(1)
 ```
-if there was no `ImportError` printed after enter, everything is OK. You can exit the console by calling the `quit()` command.
+if there was no `ImportError` nor `IOError` printed after enter, everything is OK. You can exit the console by calling the `quit()` command.
 
+
+Usage
+=====
 This "Library" now consists of one source file only - download the file `Board.py`.
 
 To run the Tuners via direct commands, then in the directory, to which you have downloaded the file, run the python console by typing
